@@ -23,7 +23,7 @@ Arquivos alterados:
 
 * [docker-compose.yml](https://github.com/AntonioAldisio/Trabalho-Individual-2021-2/blob/221f0576843403f32831d1c37b37ca8136f70f78/aplicacao/docker-compose.yml) - inclusão do container da aplicação
 
-### 3. Adição de um container do Nginx 
+## 3. Adição de um container do Nginx 
 
 A implementação teve a criação dos arquivos:
 
@@ -34,7 +34,7 @@ Arquivos alterados:
 
 * [docker-compose.yml](https://github.com/AntonioAldisio/Trabalho-Individual-2021-2/blob/d7716b2833674f14f17c4c6635abefea0163198f/aplicacao/docker-compose.yml) - inclusão do container de ngnix
 
-### 4. Integração Contínua (CI)
+## 4. Integração Contínua (CI)
 
 A implementação teve a criação dos arquivos:
 
