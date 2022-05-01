@@ -40,3 +40,15 @@ A implementação teve a criação dos arquivos:
 
 * [CI.yml](https://github.com/AntonioAldisio/Trabalho-Individual-2021-2/blob/980613302e7e8ad67ed7ab4054f683b66e0ad148/.github/workflows/CI.yml) - Arquivo do github actions que tem por finalizade executar o build, test e lint da apliacação.
 
+## 5. Deploy Contínuo (CD)
+
+A implementação teve a criação dos arquivos:
+[CD.yml](https://github.com/AntonioAldisio/Trabalho-Individual-2021-2/blob/b4d77a69d657434cf270b2f253e6c7524d12b07a/.github/workflows/CD.yml)
+
+Arquivos alterados:
+
+* [CD.yml](https://github.com/AntonioAldisio/Trabalho-Individual-2021-2/blob/bbf20c4b2755071b72751e857b804c0f7446cad6/.github/workflows/CD.yml) - Inclusão de regra de espera do CI para iniciar o CD.
+
+* [CD.yml](https://github.com/AntonioAldisio/Trabalho-Individual-2021-2/blob/3daf48bd951a250d2f82e28e1265cc11191dd984/.github/workflows/CD.yml) - Correção de erro de build de imagem
+
+* [CD.yml](https://github.com/AntonioAldisio/Trabalho-Individual-2021-2/blob/7d3dc8568316f9baec0735874e9c66931208db4d/.github/workflows/CD.yml) - Alteração do context: "{{defaultContext}}:aplicacao"
