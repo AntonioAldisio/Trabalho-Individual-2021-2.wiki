@@ -42,6 +42,8 @@ A implementação teve a criação dos arquivos:
 
 ## 5. Deploy Contínuo (CD)
 
+[Link](https://hub.docker.com/r/antonioaldisio/gcestf) para acesso do docker hub com a imagem
+
 A implementação teve a criação dos arquivos:
 [CD.yml](https://github.com/AntonioAldisio/Trabalho-Individual-2021-2/blob/b4d77a69d657434cf270b2f253e6c7524d12b07a/.github/workflows/CD.yml)
 
